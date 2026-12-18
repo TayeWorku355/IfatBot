@@ -1,0 +1,28 @@
+IfatBot — Telegram userbot (Ultroid based). Owner: Taye.
+
+Commands:
+.talive — status card
+.menu — full menu (.menu profile|admin|switch|info|approve)
+.thelp <cmd> — help for a command
+.on / .off — turn the bot on/off
+.badifat on|off — arm/disarm dangerous commands
+.sewoch — silent ban non-admins (group admin)
+.muteall / .unmuteall
+.melsulgn [all|photo|video|file|text] [n]
+.setpro bio|name|username <value>
+.setpfp — reply to a photo
+.schedpro HH:MM <bio>
+.setsto <text>
+.settgroup <group>
+.approved
+.setvar <key> <value> / .vars
+.ta / .ta ifat — the T art
+.ifat — owner card
+.addtr <trigger> | <reply> — group auto-reply
+.deltr <trigger> / .listtr
+.groupmode on|off
+.coin .dice .roll .love .gm .q
+
+Plus all Ultroid built-in commands (.help to list them).
+
+Made with Taye.
